@@ -1,1 +1,1 @@
-Welcome to the allegro_wiki wiki!
+현재 알레그로 비바체 한국어 번역 진행중
